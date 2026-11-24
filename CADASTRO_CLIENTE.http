@@ -1,0 +1,6 @@
+@CADASTRO_CLIENTE_HostAddress = http://localhost:5234
+
+GET {{CADASTRO_CLIENTE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
