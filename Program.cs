@@ -1,5 +1,5 @@
 
-using backendbiblioteca.Data;
+using Cadastro_cliente.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
