@@ -1,10 +1,11 @@
+
 // Importa as classes da biblioteca Npgsql,
 // responsável pela comunicação entre C# e PostgreSQL.
 using Npgsql;
 
-// Define que a classe pertence ao namespace LojaApi.Data.
+// Define que a classe pertence ao namespace Cadastro_cliente.Data.
 // O namespace ajuda a organizar as classes da aplicação.
-namespace backendbiblioteca.Data;
+namespace Cadastro_cliente.Data;
 
 // Declara a classe pública responsável pela conexão com o banco.
 //
@@ -122,4 +123,4 @@ public class ConexaoBanco : IAsyncDisposable
         // incluindo as conexões mantidas por ela.
         await _fonteDados.DisposeAsync();
     }
-}
+}  
