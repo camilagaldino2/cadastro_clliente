@@ -2,7 +2,7 @@
 Importa o namespace onde está localizada
 a classe ConexaoBanco.
 */
-using backendbiblioteca.Data;
+using Cadastro_cliente.Data;
 
 /*
 Importa os recursos do ASP.NET Core MVC.
@@ -15,7 +15,7 @@ using Microsoft.AspNetCore.Mvc;
 Define que esta classe pertence ao namespace LojaApi.Controllers.
 O namespace ajuda a organizar os Controllers da aplicação.
 */
-namespace backendbiblioteca.Controllers;
+namespace Cadastro_cliente.Controllers;
 
 /* 
 Informa ao ASP.NET Core que esta classe
